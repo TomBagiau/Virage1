@@ -3,6 +3,7 @@
     "name": "Virage1",
     "slug": "Virage1",
     "version": "1.0.0",
+    "scheme": "virage1",
 
     "web": {
       "favicon": "./assets/favicon.png"
